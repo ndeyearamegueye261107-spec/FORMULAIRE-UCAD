@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<style>
+    section{
+        width: 50%;
+        padding-left: 25%;
+        border-radius: 5px black ;
+    }
+    .body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f2f2f2;
+    }
+    .cham{
+        font-weight: 13px;
+        color: rgb(241, 7, 7);
+        margin: 10px 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .title{
+        padding: 10px;
+        background-color: rgb(155, 149, 149) ;
+        text-align: center;
+        border-radius: 8px;
+        font-weight: bold;
+        margin: 0px 10px 0px 10px;
+        width: 550px;
+    }
+    .marie{
+        padding: 5px;
+        margin: 5px;
+    }
+    .info{
+        margin-bottom: 25px;
+        padding: 10px;
+        margin: 5px;
+    }
+    .button{
+        box-sizing: border-box;
+        border-radius: 90px;
+    }
+    .mon{
+        background-color: aqua;
+    }
+    .ma{
+        background-color: rgb(83, 168, 83);
+        margin-left: 40%;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+    .mes{
+        background-color: red;
+         margin-bottom: 20px;
+         margin-top: 20px;
+    }
+</style>    
+    <section>
+    <div class="title">
+        <h2> creation compte etudiants </h2>
+    </div>
+    
+    <div class="cham">
+        <br><b><p>. Tous les champs sont obligatoires</p></b></br>
+       <br><b><p>. Le mot de passe doit contenir 8 caracteres minimum caracteres minimum avec un melange de chiffres et de lettres</p></b></br>
+</div>
+<fieldset>
+<div class="marie">
+       <label for="type">type d'itentifiant</label>
+        <select>
+            <option>selectionner le type d'itentifiant</option>
+            <option>numero carte etudiant</option>
+            <option>numero table</option>
+            <option>CIN/passeport</option>
+            <option>INE</option>
+        </select>       
+</div>
+<div class="info">
+    <label for="votre identifiant">votre identifiant :</label>
+    <input type="text" name="identifiant" placeholder="votre identifiant">
+</div>
+<div class="info">
+    <label for="nom">nom de famille :</label>
+    <input type="text" name="nom de famille" placeholder="nom de famille"></div>
+<div class="info">
+    <label for="prenoms">prenoms :</label>
+    <input type="text" name="prenoms" placeholder="prenoms">
+</div>
+<div class="info">
+    <label for="mot de passe">mot de passe :</label>
+    <input type="password" name="mot de passe" placeholder="creer un mot de passe">
+</div>
+<div class="info">
+    <label for="E-mail personnel">E-mail personnel:</label>
+    <input type="password" name="e-mail" placeholder="E-mail personnaliser">
+</div>
+<div class="info">
+    <label for="captcha">captcha :</label>
+    <input type="text" name="captcha" placeholder="saisissez les captcha">
+</div>
+<div class="button">
+<button class="mon">regenerer</button>
+</div>
+<div>
+    <fieldset>
+<button class="ma">valider</button>
+<button class="mes">annuller</button>
+</fieldset>
+    </div>
+    </section> 
+</body>
+</html>
